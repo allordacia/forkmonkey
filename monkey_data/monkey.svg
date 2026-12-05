@@ -75,16 +75,20 @@
 <circle cx="162" cy="185" r="12" fill="#3D2314"/>
 <circle cx="162" cy="185" r="6" fill="#000"/>
 <circle cx="166" cy="181" r="4" fill="white"/>
-<path d="M223 185 Q238 193 253 185" stroke="#3D2314" stroke-width="3" fill="none"/>
+<ellipse cx="238" cy="185" rx="18" ry="20" fill="white"/>
+<circle cx="238" cy="185" r="12" fill="#3D2314"/>
+<circle cx="238" cy="185" r="6" fill="#000"/>
+<circle cx="242" cy="181" r="4" fill="white"/>
 <g>
             <ellipse cx="200" cy="230" rx="25" ry="18" fill="#8B4513"/>
             <ellipse cx="200" cy="230" rx="22" ry="15" fill="#A0522D"/>
             <ellipse cx="192" cy="230" rx="5" ry="7" fill="#5D2E0C"/>
             <ellipse cx="208" cy="230" rx="5" ry="7" fill="#5D2E0C"/>
         </g>
-<line x1="182" y1="260" x2="218" y2="260" stroke="#5D2E0C" stroke-width="2"/>
+<ellipse cx="200" cy="265" rx="28" ry="18" fill="#8B0000"/>
+<ellipse cx="200" cy="272" rx="18" ry="7" fill="#FF6B6B"/>
 <path d="M140 110 Q120 50 150 40" stroke="#8B0000" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M260 110 Q280 50 250 40" stroke="#8B0000" stroke-width="12" fill="none" stroke-linecap="round"/>
-<circle cx="100" cy="100" r="3" fill="#FFD700" opacity="0.6"/><circle cx="168" cy="112" r="3" fill="#FFD700" opacity="0.6"/><circle cx="236" cy="124" r="3" fill="#FFD700" opacity="0.6"/><circle cx="104" cy="136" r="3" fill="#FFD700" opacity="0.6"/><circle cx="172" cy="148" r="3" fill="#FFD700" opacity="0.6"/><circle cx="240" cy="160" r="3" fill="#FFD700" opacity="0.6"/><circle cx="108" cy="172" r="3" fill="#FFD700" opacity="0.6"/><circle cx="176" cy="184" r="3" fill="#FFD700" opacity="0.6"/><circle cx="244" cy="196" r="3" fill="#FFD700" opacity="0.6"/><circle cx="112" cy="208" r="3" fill="#FFD700" opacity="0.6"/><circle cx="180" cy="220" r="3" fill="#FFD700" opacity="0.6"/><circle cx="248" cy="232" r="3" fill="#FFD700" opacity="0.6"/>
+<circle cx="100" cy="100" r="3" fill="#FFD700" opacity="0.6"/><circle cx="189" cy="201" r="3" fill="#FFD700" opacity="0.6"/><circle cx="278" cy="102" r="3" fill="#FFD700" opacity="0.6"/><circle cx="167" cy="203" r="3" fill="#FFD700" opacity="0.6"/><circle cx="256" cy="104" r="3" fill="#FFD700" opacity="0.6"/><circle cx="145" cy="205" r="3" fill="#FFD700" opacity="0.6"/><circle cx="234" cy="106" r="3" fill="#FFD700" opacity="0.6"/><circle cx="123" cy="207" r="3" fill="#FFD700" opacity="0.6"/><circle cx="212" cy="108" r="3" fill="#FFD700" opacity="0.6"/><circle cx="101" cy="209" r="3" fill="#FFD700" opacity="0.6"/><circle cx="190" cy="110" r="3" fill="#FFD700" opacity="0.6"/><circle cx="279" cy="211" r="3" fill="#FFD700" opacity="0.6"/>
 <g transform="translate(325, 15)">
             <rect width="65" height="22" rx="4" fill="#9370DB" opacity="0.9"/>
             <text x="32" y="15" font-size="8" fill="#FFF" text-anchor="middle" font-family="sans-serif" font-weight="bold">RARE</text>
