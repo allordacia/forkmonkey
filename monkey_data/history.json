@@ -6127,6 +6127,22 @@
         "special": "particles"
       },
       "story": "Your monkey evolved! Changes: body_color: bronze \u2192 copper, face_expression: laughing \u2192 surprised"
+    },
+    {
+      "timestamp": "2026-12-07T07:12:32.537685",
+      "dna_hash": "eb35035f78daf041",
+      "generation": 2,
+      "mutation_count": 188,
+      "rarity_score": 61.66666666666667,
+      "traits": {
+        "body_color": "copper",
+        "face_expression": "surprised",
+        "accessory": "horns",
+        "pattern": "aurora",
+        "background": "black_hole",
+        "special": "particles"
+      },
+      "story": "Your monkey rested today. No visible changes."
     }
   ]
 }
