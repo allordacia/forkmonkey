@@ -6175,6 +6175,22 @@
         "special": "particles"
       },
       "story": "Your monkey rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-10T13:49:34.615056",
+      "dna_hash": "3b52ad8ec1f86204",
+      "generation": 2,
+      "mutation_count": 189,
+      "rarity_score": 61.66666666666667,
+      "traits": {
+        "body_color": "copper",
+        "face_expression": "surprised",
+        "accessory": "laser_eyes",
+        "pattern": "aurora",
+        "background": "black_hole",
+        "special": "particles"
+      },
+      "story": "Your monkey evolved! Changes: accessory: horns \u2192 laser_eyes"
     }
   ]
 }
