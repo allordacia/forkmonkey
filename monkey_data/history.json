@@ -6287,6 +6287,22 @@
         "special": "transcendent"
       },
       "story": "Your monkey rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-17T05:14:33.948642",
+      "dna_hash": "c1adc492fc71575b",
+      "generation": 2,
+      "mutation_count": 193,
+      "rarity_score": 68.33333333333333,
+      "traits": {
+        "body_color": "gray",
+        "face_expression": "surprised",
+        "accessory": "laser_eyes",
+        "pattern": "aurora",
+        "background": "black_hole",
+        "special": "transcendent"
+      },
+      "story": "Your monkey rested today. No visible changes."
     }
   ]
 }
