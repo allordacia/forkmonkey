@@ -6335,6 +6335,22 @@
         "special": "transcendent"
       },
       "story": "Your monkey evolved! Changes: accessory: laser_eyes \u2192 wings"
+    },
+    {
+      "timestamp": "2026-12-20T04:20:28.083122",
+      "dna_hash": "14a5cdd852a88c55",
+      "generation": 2,
+      "mutation_count": 196,
+      "rarity_score": 68.33333333333333,
+      "traits": {
+        "body_color": "gray",
+        "face_expression": "surprised",
+        "accessory": "wings",
+        "pattern": "aurora",
+        "background": "black_hole",
+        "special": "aura"
+      },
+      "story": "Your monkey evolved! Changes: special: transcendent \u2192 aura"
     }
   ]
 }
