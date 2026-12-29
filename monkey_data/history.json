@@ -6479,6 +6479,22 @@
         "special": "aura"
       },
       "story": "Your monkey evolved! Changes: body_color: bronze \u2192 brown"
+    },
+    {
+      "timestamp": "2026-12-29T06:33:20.749540",
+      "dna_hash": "585f6473e70d562f",
+      "generation": 2,
+      "mutation_count": 201,
+      "rarity_score": 60.0,
+      "traits": {
+        "body_color": "brown",
+        "face_expression": "surprised",
+        "accessory": "wings",
+        "pattern": "aurora",
+        "background": "volcano",
+        "special": "aura"
+      },
+      "story": "Your monkey rested today. No visible changes."
     }
   ]
 }
