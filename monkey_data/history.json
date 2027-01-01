@@ -6527,6 +6527,22 @@
         "special": "aura"
       },
       "story": "Your monkey rested today. No visible changes."
+    },
+    {
+      "timestamp": "2027-01-01T05:59:22.282384",
+      "dna_hash": "53dc9faa3085cc47",
+      "generation": 2,
+      "mutation_count": 202,
+      "rarity_score": 60.0,
+      "traits": {
+        "body_color": "gray",
+        "face_expression": "surprised",
+        "accessory": "wings",
+        "pattern": "aurora",
+        "background": "volcano",
+        "special": "aura"
+      },
+      "story": "Your monkey evolved! Changes: body_color: brown \u2192 gray"
     }
   ]
 }
